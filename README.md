@@ -48,7 +48,7 @@ joint angles, joint velocities, gripper half-gap, cube position, cube yaw, pad p
 
 It outputs a 7-dim action $a_t = [\,q^{des}_t,\ w_t\,]$: absolute joint position targets for the six position servos and a gripper width command. Gravity is fed forward, so a target is a target, not a suggestion.
 
-One trick that matters more than any architecture choice below: the network predicts the targets **relative to the current joints**, $q^{des}_{t+j} - q_t$, and adds $q_t$ back at execution. Across the dataset an absolute target spreads over ~0.3 rad, while one tick of motion is ~0.03 rad. A regression error of a few percent on the absolute value eats the whole step. Measured on Chunk-MLP with everything else fixed: 20% -> 58% success at 50 demos, 96% -> 100% at 200, just from this change (pilot runs, not in `results.json`).
+One trick that matters more than any architecture choice below: the network predicts the targets **relative to the current joints**, $q^{des}_{t+j} - q_t$, and adds $q_t$ back at execution. Across the dataset an absolute target spreads over ~0.3 rad, while one tick of motion is ~0.03 rad. A regression error of a few percent on the absolute value eats the whole step. Measured on Chunk-MLP with everything else fixed: 20% -> 58% success at 50 demos, 96% -> 100% at 200, just from this change (pilot runs, not in `results.json`)
 
 Success = cube resting on the pad (center within 4.5 cm) and the gripper open. Max 10 s per episode.
 
