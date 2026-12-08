@@ -40,7 +40,7 @@ The setup here is the classic one from modern robot learning papers, scaled down
 
 ### The task, formally
 
-Every tick (20 Hz) the policy sees a 20-dim observation
+Every tick (20 Hz) the policy sees a 20-dim observation.
 
 $$o_t = \big[\,q_t,\ \dot q_t,\ g_t,\ p^{cube}_t,\ \sin 4\psi_t,\ \cos 4\psi_t,\ p^{pad}\,\big]$$
 
