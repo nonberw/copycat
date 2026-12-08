@@ -14,7 +14,7 @@
 
 ---
 
-## TL;DR
+## TL;DR.
 
 - **A pick-and-place task in MuJoCo** on the ARMageddon arm with a real two-finger gripper: random cube position and yaw, random target pad, contact physics, no teleporting.
 - **A scripted expert** (state machine + ARMageddon IK on privileged state) that succeeds on 100/100 evaluation layouts, and on 98/100 with 0.02 rad of correlated noise shoved into every joint command.
