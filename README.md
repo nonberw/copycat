@@ -60,7 +60,7 @@ $$x^{cmd} = x_t + \mathrm{clip}\big(k\,(x^{goal} - x_t),\ v_{max}\Delta t\big)$$
 
 (orientation gets the same treatment on SO(3) via the log map), and solves 6D IK from the current joints. Lost the cube mid-carry? Back to `approach`. Cube landed off the pad? Go get it again. That's what makes DART work: the teacher has to know how to recover from states it would never get into by itself.
 
-### Behavior cloning
+### Behavior cloning.
 
 Given demos $\mathcal D = \{(o_t, a_t)\}$, BC is just regression:
 
