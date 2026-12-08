@@ -44,7 +44,7 @@ Every tick (20 Hz) the policy sees a 20-dim observation
 
 $$o_t = \big[\,q_t,\ \dot q_t,\ g_t,\ p^{cube}_t,\ \sin 4\psi_t,\ \cos 4\psi_t,\ p^{pad}\,\big]$$
 
-joint angles, joint velocities, gripper half-gap, cube position, cube yaw, pad position. The yaw goes in as $\sin 4\psi, \cos 4\psi$ because a cube looks identical every 90 degrees, so the raw angle would make the network learn four copies of the same thing plus a discontinuity.
+joint angles, joint velocities, gripper half-gap, cube position, cube yaw, pad position. The yaw goes in as $\sin 4\psi, \cos 4\psi$ because a cube looks identical every 90 degrees, so the raw angle would make the network learn four copies of the same thing plus a discontinuity
 
 It outputs a 7-dim action $a_t = [\,q^{des}_t,\ w_t\,]$: absolute joint position targets for the six position servos and a gripper width command. Gravity is fed forward, so a target is a target, not a suggestion.
 
