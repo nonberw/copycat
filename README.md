@@ -86,7 +86,7 @@ Instead of one action, predict the next $k$:
 
 $$\pi_\theta(o_t) = (\hat a_{t}, \hat a_{t+1}, \dots, \hat a_{t+k-1}), \qquad \mathcal L = \frac1k \sum_{j=0}^{k-1} \big\|\hat a_{t+j} - a_{t+j}\big\|_1$$
 
-This is the main idea of ACT (Zhao et al., 2023). Predicting a chunk cuts the effective decision horizon by $k$, and it forces the network to commit to a coherent motion instead of re-deciding (and dithering) every tick.
+This is the main idea of ACT (Zhao et al., 2023). Predicting a chunk cuts the effective decision horizon by $k$, and it forces the network to commit to a coherent motion instead of re-deciding (and dithering) every tick
 
 **Temporal ensembling.** We still query every tick, so at time $t$ there are up to $k$ predictions for the current step, one from each recent chunk. Execute their weighted average:
 
