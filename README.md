@@ -33,7 +33,7 @@ The setup here is the classic one from modern robot learning papers, scaled down
 1. A **task**: pick a cube from a random spot (random yaw too) and place it on a randomly placed target pad. ARMageddon arm ([project 1](https://github.com/nonberw/armageddon)), parallel gripper, real contact physics.
 2. An **expert** that cheats: it reads the true cube pose straight from the simulator and solves IK with ARMageddon. It's basically a teacher with the answer key.
 3. **Demonstrations** recorded from the expert, with **DART noise** so the dataset also contains "oops, I drifted, here's how to get back".
-4. **Policies** trained on those demos with plain supervised learning: a BC MLP, an MLP with action chunks, and a small ACT-style transformer with action chunks and temporal ensembling.
+4. **Policies** trained on those demos with plain supervised learning: a BC MLP, an MLP with action chunks, and a small ACT-style transformer with action chunks and temporal ensembling
 5. **Evaluation** on 100 unseen layouts per config, with confidence intervals, because "it worked when I tried it" is not a result.
 
 ## How it works (the math, no cap)
