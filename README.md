@@ -38,7 +38,7 @@ The setup here is the classic one from modern robot learning papers, scaled down
 
 ## How it works (the math, no cap)
 
-### The task, formally
+### The task, formally.
 
 Every tick (20 Hz) the policy sees a 20-dim observation.
 
