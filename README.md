@@ -21,7 +21,7 @@
 - **DART noise injection** while recording demos, so the dataset contains recoveries, not just the happy path.
 - **Three policies from scratch in PyTorch**: BC-MLP, Chunk-MLP, and ACT-lite (transformer + action chunks + temporal ensembling).
 - **38 trained-and-evaluated configs, 100 unseen layouts each**, with 95% confidence intervals. Headline: with 200 demos, **ACT-lite places the cube 98% of the time, Chunk-MLP 100%, plain BC 82%**.
-- **The honest twist**: the transformer is not the hero. Chunking is. An MLP that predicts 10 actions matches the transformer everywhere, and the transformer predicting 1 action is the worst thing in the repo (3%).
+- **The honest twist**: the transformer is not the hero. Chunking is. An MLP that predicts 10 actions matches the transformer everywhere, and the transformer predicting 1 action is the worst thing in the repo (3%)
 - **21 tests**, and every number in the results tables comes straight from [`results/results.json`](results/results.json).
 
 ## What even is this
