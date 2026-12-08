@@ -68,7 +68,7 @@ $$\min_\theta\ \mathbb E_{(o,a)\sim\mathcal D}\ \big\| \pi_\theta(o) - a \big\|_
 
 The catch is **compounding error** (Ross et al., 2011). The policy is trained on the expert's state distribution, but at test time it visits its own. A small mistake puts it in a slightly unfamiliar state, where it makes a bigger mistake, and so on. With a per-step error rate $\epsilon$ over a horizon $T$, the expected cost can grow like $O(\epsilon T^2)$ instead of $O(\epsilon T)$. A quadratic is not the vibe.
 
-### DART: noise in, clean labels out
+### DART: noise in, clean labels out.
 
 DART (Laskey et al., 2017) fixes the distribution mismatch on the data side. While recording, the robot executes a perturbed action, but the dataset stores the clean one:
 
