@@ -26,7 +26,7 @@
 
 ## What even is this
 
-Teaching a robot by writing code for every situation does not scale. Teaching it with reinforcement learning means letting it flail for a few million episodes. **Imitation learning** is the third option: show it how it's done, a few dozen times, and let a network copy the vibe.
+Teaching a robot by writing code for every situation does not scale. Teaching it with reinforcement learning means letting it flail for a few million episodes. **Imitation learning** is the third option: show it how it's done, a few dozen times, and let a network copy the vibe
 
 The setup here is the classic one from modern robot learning papers, scaled down to fit on a laptop:
 
