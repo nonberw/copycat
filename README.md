@@ -24,7 +24,7 @@
 - **The honest twist**: the transformer is not the hero. Chunking is. An MLP that predicts 10 actions matches the transformer everywhere, and the transformer predicting 1 action is the worst thing in the repo (3%)
 - **21 tests**, and every number in the results tables comes straight from [`results/results.json`](results/results.json).
 
-## What even is this
+## What even is this.
 
 Teaching a robot by writing code for every situation does not scale. Teaching it with reinforcement learning means letting it flail for a few million episodes. **Imitation learning** is the third option: show it how it's done, a few dozen times, and let a network copy the vibe
 
