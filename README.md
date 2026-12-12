@@ -9,7 +9,7 @@
 > No LeRobot, no robomimic, no pretrained anything. Just MuJoCo, PyTorch and a very patient expert.
 
 ![demo](assets/demo.gif)
-
+ 
 *The learned ACT-lite policy (not the scripted expert) on the first 5 evaluation layouts, back to back, no cherry-picking: these are seeds 100000-100004, never seen in training. 5/5 placed. Played at 1.5x.*
 
 --- 
