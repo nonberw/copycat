@@ -13,7 +13,7 @@
 *The learned ACT-lite policy (not the scripted expert) on the first 5 evaluation layouts, back to back, no cherry-picking: these are seeds 100000-100004, never seen in training. 5/5 placed. Played at 1.5x.* 
 
 --- 
-
+ 
 ## TL;DR
 
 - **A pick-and-place task in MuJoCo** on the ARMageddon arm with a real two-finger gripper: random cube position and yaw, random target pad, contact physics, no teleporting.
